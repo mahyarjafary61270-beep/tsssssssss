@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎧 TS3 Music Bot
+<img src="banner.svg" alt="TS3 Music Bot by Mahyar" width="100%">
 
 **ربات موزیک TeamSpeak 3، آمادهٔ اجرا روی Railway**
 
@@ -15,8 +15,8 @@
 
 ## ✨ امکانات
 
-| | |
-|---|---|
+| | امکان |
+|:---:|---|
 | 📻 | پخش رادیو، استریم و لینک مستقیم |
 | 🔎 | جستجو و پخش از SoundCloud با `!sc` |
 | 📂 | ساخت و مدیریت پلی‌لیست |
