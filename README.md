@@ -1,27 +1,28 @@
 <div align="center">
 
-<img src="banner.svg" alt="TS3 Music Bot by Mahyar" width="100%">
+<img src="assets/hero.svg" alt="TS3 Music Bot by Mahyar" width="100%">
 
-**ربات موزیک TeamSpeak 3، آمادهٔ اجرا روی Railway**
+<p dir="rtl"><b>ربات موزیک TeamSpeak 3، آمادهٔ اجرا روی Railway</b></p>
 
-![TeamSpeak](https://img.shields.io/badge/TeamSpeak-3-2580C3?style=for-the-badge&logo=teamspeak&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Railway](https://img.shields.io/badge/Deploy-Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
-![SoundCloud](https://img.shields.io/badge/SoundCloud-search-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white)
+[امکانات](#features) • [راه‌اندازی](#setup) • [دستورها](#commands) • [رفع مشکل](#help)
 
 </div>
 
 <div dir="rtl">
 
-## ✨ امکانات
+<a name="features"></a>
 
-| | امکان |
-|:---:|---|
-| 📻 | پخش رادیو، استریم و لینک مستقیم |
-| 🔎 | جستجو و پخش از SoundCloud با `!sc` |
-| 📂 | ساخت و مدیریت پلی‌لیست |
-| 🖥️ | پنل مدیریت تحت وب |
-| 🛡️ | سطح دسترسی جدا برای ادمین و کاربران |
+## امکانات
+
+<img src="assets/features.svg" alt="پخش استریم، جستجوی SoundCloud، پلی‌لیست، پنل وب، سطح دسترسی و Docker" width="100%">
+
+## معماری
+
+<img src="assets/stack.svg" alt="Railway، TS3AudioBot و TeamSpeak 3" width="100%">
+
+<img src="assets/studio.svg" alt="هدفون و گرامافون نئونی" width="100%">
+
+<a name="setup"></a>
 
 ## 🚀 راه‌اندازی
 
@@ -42,6 +43,8 @@
 | `TS_PASSWORD` | رمز سرور | ➖ |
 
 > برای تغییر آدرس، نام، کانال یا رمز بعد از اولین اجرا، فایل `/data/bots/default/bot.toml` را حذف کنید.
+
+<a name="commands"></a>
 
 ## 🎮 دستورها
 
@@ -65,10 +68,13 @@
 ├── Dockerfile   # ساخت ایمیج
 ├── start.sh     # تنظیمات و اجرا
 ├── Sc.cs        # دستور !sc
+├── assets/      # تصاویر README
 └── README.md
 ```
 
 <div dir="rtl">
+
+<a name="help"></a>
 
 ## 🩺 رفع مشکل
 
